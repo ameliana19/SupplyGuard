@@ -14,6 +14,7 @@ use App\Http\Controllers\WatchlistController;
 use App\Http\Controllers\NewsController;
 use App\Http\Controllers\LoginController;
 use App\Http\Controllers\ShipmentController;
+use App\Http\Controllers\AdminController;
 
 use App\Http\Controllers\Api\DashboardController as ApiDashboardController;
 use App\Http\Controllers\Api\CountryController as ApiCountryController;
