@@ -1,11 +1,55 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# SupplyGuard - Supply Chain Risk Intelligence Platform
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+SupplyGuard adalah website berbasis Framework Laravel dengan integrasi Multi API yang digunakan untuk memantau risiko rantai pasok global secara real-time. Sistem ini mengintegrasikan data negara, cuaca, ekonomi, nilai tukar mata uang, pelabuhan, berita, dan peta dunia untuk membantu analisis risiko supply chain.
+
+## Tampilan Menu Website
+
+### 1. Landing Page
+![Landing Page](public/screenshots/landing.png)
+
+### 2. Login
+![Login](public/screenshots/login.png)
+
+### 3. Dashboard
+![Dashboard](public/screenshots/dashboard.png)
+
+### 4. Data Negara
+![Data Negara](public/screenshots/negara.png)
+
+### 5. Cuaca
+![Cuaca](public/screenshots/cuaca.png)
+
+### 6. Mata Uang
+![Mata Uang](public/screenshots/mata-uang.png)
+
+### 7. Ekonomi
+![Ekonomi](public/screenshots/ekonomi.png)
+
+### 8. Pelabuhan
+![Pelabuhan](public/screenshots/pelabuhan.png)
+
+### 9. Tingkat Risiko
+![Tingkat Risiko](public/screenshots/tingkat-risiko.png)
+
+### 10. Perbandingan Negara
+![Perbandingan](public/screenshots/perbandingan.png)
+
+### 11. Daftar Pantauan
+![Daftar Pantauan](public/screenshots/daftar-pantauan.png)
+
+### 12. Berita
+![Berita](public/screenshots/berita.png)
+
+### 13. Peta Dunia
+![Peta Dunia](public/screenshots/peta-dunia.png)
+
+### 14. Perencanaan Pengiriman
+![Perencanaan Pengiriman](public/screenshots/perencanaan.png)
+
+### 15. Administrator
+![Administrator](public/screenshots/administrator.png)
+
+---
 
 ## About Laravel
 
